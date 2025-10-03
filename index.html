@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./src/index.js" defer></script>
+    <style>
+        body {
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 1em;
+            margin: 10em;
+            font-size: 1.25em;
+        }
+        body * {
+            font:inherit;
+            width: 15em;
+        }
+    </style>
+</head>
+<body>
+    <select id="colorSelect">
+        <option value="Red">Червоний</option>
+        <option value="Green">Зелений</option>
+        <option value="Blue">Синій</option>
+    </select>
+    
+    <input id="hobbyInput" type="text" placeholder="Хобі">
+    <input id="experienceInput" type="number" placeholder="Роки досвіду">
+
+    <button id="execute">Виконати скрипт</button>
+    
+    <div id="result"></div>
+</body>
+</html>
